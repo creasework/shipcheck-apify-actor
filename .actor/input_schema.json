@@ -1,0 +1,40 @@
+{
+  "title": "ShipCheck Website Health Audit Input",
+  "description": "Enter up to 100 domains or URLs to run ShipCheck's 6-pillar live website audit (Uptime, SSL/TLS, Security Headers, Broken Links, SEO/llms.txt, Email DNS).",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "urls"
+  ],
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of public website URLs or domains to audit (max 100 per run). Example: [\"https://example.com\", \"stripe.com\"].",
+      "editor": "stringList",
+      "prefill": [
+        "https://example.com"
+      ],
+      "maxItems": 100
+    },
+    "apiKey": {
+      "title": "ShipCheck API Key (optional)",
+      "type": "string",
+      "description": "Optional sc_... API key from https://shipcheck.creasework.com/pricing to use your direct subscription quota and skip Apify Pay-per-Event charges. Leave blank to auto-mint a free ShipCheck key (10 audits/month).",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "saveReport": {
+      "title": "Generate Printable PDF Report Links",
+      "type": "boolean",
+      "description": "Store each audit for 30 days and return a print-ready agency PDF report URL (/report/:id).",
+      "default": true
+    },
+    "failOnCritical": {
+      "title": "Fail Run on Critical Issues",
+      "type": "boolean",
+      "description": "Mark the Apify run as failed if any audited website reports critical_count > 0 (useful for scheduled monitoring).",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "actorSpecification": 1,
+  "name": "shipcheck-site-audit",
+  "title": "Website Health Scorecard: SSL, Security Headers, Broken Links, SEO & DMARC",
+  "description": "Audit up to 100 client or prospect websites in one run for uptime, TLS/SSL expiry, security headers, broken links, SEO/llms.txt, and SPF/DMARC/MX email DNS — Grade A+ to F plus printable agency PDF report links.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "categories": [
+    "SEO_TOOLS",
+    "DEVELOPER_TOOLS",
+    "AUTOMATION"
+  ],
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "ShipCheck Website Audit Results",
+      "views": {
+        "overview": {
+          "title": "Audit Scorecard",
+          "transformation": {
+            "fields": [
+              "url",
+              "grade",
+              "score",
+              "critical_count",
+              "warning_count",
+              "ssl_days_left",
+              "broken_links",
+              "security_score",
+              "seo_score",
+              "dmarc_ok",
+              "report_url"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}

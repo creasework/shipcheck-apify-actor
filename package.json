@@ -1,0 +1,19 @@
+{
+  "name": "shipcheck-apify-actor",
+  "version": "1.0.0",
+  "description": "Batch website health auditor (Grade A+–F): SSL/TLS expiry, security headers, broken links, SEO/llms.txt & DMARC/SPF/MX via ShipCheck by Creasework.",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}
