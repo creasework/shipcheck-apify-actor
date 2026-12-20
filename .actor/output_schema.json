@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ShipCheck Website Audit Output",
+  "description": "Structured 6-pillar website health scorecard rows (Grade A+ to F) for every audited domain.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit Scorecards",
+      "description": "Default dataset containing one structured health scorecard per audited website URL.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -163,6 +163,8 @@ async function main() {
     if (summary.failOnCritical && summary.totalCritical > 0) {
       await Actor.fail(`ShipCheck found ${summary.totalCritical} critical issue(s) across audited sites.`);
     }
+  } catch (err) {
+    await Actor.fail(err?.message || String(err));
   } finally {
     await Actor.exit();
   }
