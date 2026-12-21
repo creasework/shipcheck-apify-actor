@@ -5,9 +5,9 @@
 const { Actor, log } = require('apify');
 
 const BASE_URL = (process.env.SHIPCHECK_BASE_URL || 'https://shipcheck.creasework.com').replace(/\/+$/, '');
-const UPGRADE_STARTER = `${BASE_URL}/buy/instant?pack=starter_monthly&ref=apify`;
-const UPGRADE_PRO = `${BASE_URL}/buy/instant?pack=pro_monthly&ref=apify`;
-const UPGRADE_AGENCY = `${BASE_URL}/buy/instant?pack=agency_monthly&ref=apify`;
+const UPGRADE_STARTER = `${BASE_URL}/pricing?ref=apify`;
+const UPGRADE_PRO = `${BASE_URL}/pricing?ref=apify`;
+const UPGRADE_AGENCY = `${BASE_URL}/pricing?ref=apify`;
 
 async function postJson(url, body, headers = {}) {
   const res = await fetch(url, {

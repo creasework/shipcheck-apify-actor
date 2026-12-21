@@ -10,9 +10,9 @@ Built and operated by **Creasework** (`hello@creasework.com`).
 
 Use **ShipCheck** directly for continuous monitoring, Slack/Discord/HMAC alerts, GitHub Actions CI gates, and white-label printable agency reports (**2 months free on annual plans**, zero Apify compute overhead):
 
-- **Starter — €19/mo** (`€190/yr`) — 5 sites, hourly checks, 500 CI audits/mo · [Start Starter](https://shipcheck.creasework.com/buy/instant?pack=starter_monthly&ref=apify)
-- **Pro — €49/mo** (`€490/yr`, *Most Popular*) — 25 sites, 15-min checks, 5,000 CI audits/mo · [Start Pro](https://shipcheck.creasework.com/buy/instant?pack=pro_monthly&ref=apify)
-- **Agency — €149/mo** (`€1,490/yr`) — 100 sites, 5-min checks, 25,000 CI audits/mo + white-label reports · [Start Agency](https://shipcheck.creasework.com/buy/instant?pack=agency_monthly&ref=apify)
+- **Starter — €19/mo** (`€190/yr`) — 5 sites, hourly checks, 500 CI audits/mo · [View Starter](https://shipcheck.creasework.com/pricing?ref=apify)
+- **Pro — €49/mo** (`€490/yr`, *Most Popular*) — 25 sites, 15-min checks, 5,000 CI audits/mo · [View Pro](https://shipcheck.creasework.com/pricing?ref=apify)
+- **Agency — €149/mo** (`€1,490/yr`) — 100 sites, 5-min checks, 25,000 CI audits/mo + white-label reports · [View Agency](https://shipcheck.creasework.com/pricing?ref=apify)
 - Try the free zero-signup live audit: [shipcheck.creasework.com](https://shipcheck.creasework.com/)
 
 ### Gate Every Deploy in GitHub Actions
@@ -69,3 +69,5 @@ When Pay-per-Event (`site_audited`) is enabled and no direct `apiKey` is supplie
 - Email: `hello@creasework.com`
 - OpenAPI 3.1: `https://shipcheck.creasework.com/openapi.json`
 - Pricing: `https://shipcheck.creasework.com/pricing`
+
+> **Founding Member rate:** 20% off first 3 months auto-applied at checkout via `FOUNDING20`.
